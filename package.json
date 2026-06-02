@@ -27,7 +27,7 @@
   "dependencies": {
     "colors": "^1.0.3",
     "commander": "^2.5.0",
-    "mongoose": "^8.19.1",
+    "mongoose": "^8.22.1",
     "prompt": "^0.2.14"
   },
   "devDependencies": {
